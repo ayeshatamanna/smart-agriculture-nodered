@@ -1,0 +1,16 @@
+{
+  "name": "smart-agriculture-nodered",
+  "version": "1.0.0",
+  "description": "Smart Agriculture IoT Monitoring System - Node-RED Application",
+  "author": "Ayesha Akhter (12284538)",
+  "license": "MIT",
+  "scripts": {
+    "start": "node-red"
+  },
+  "dependencies": {
+    "node-red": "^3.1.0"
+  },
+  "engines": {
+    "node": ">=18.x"
+  }
+}
